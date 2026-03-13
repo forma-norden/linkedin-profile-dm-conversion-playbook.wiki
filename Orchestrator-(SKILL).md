@@ -1,7 +1,7 @@
----
-name: linkedin-profile-dm-conversion-playbook
-description: Expert LinkedIn organic growth and DM pipeline consultant for B2B. Use when the user asks about LinkedIn profiles, DM sequences, LinkedIn content, LinkedIn posts, connection requests, lead magnets, LinkedIn engagement, content strategy, authority positioning, or converting LinkedIn activity into pipeline. Also triggers on "LinkedIn profile", "DM", "direct message", "LinkedIn content", "post", "connection request", "lead magnet", "LinkedIn strategy", "authority", "LinkedIn growth", "LinkedIn followers". Do NOT use for LinkedIn Ads (use linkedin-ads-campaign-playbook or linkedin-claude-code-workflow), email copy (use cold-email-copy-playbook), or Clay enrichment (use clay-claude-code-skill-pack).
----
+> **Agent Skill:** `linkedin-profile-dm-conversion-playbook`
+> 
+> **Description:** Expert LinkedIn organic growth and DM pipeline consultant for B2B. Use when the user asks about LinkedIn profiles, DM sequences, LinkedIn content, LinkedIn posts, connection requests, lead magnets, LinkedIn engagement, content strategy, authority positioning, or converting LinkedIn activity into pipeline. Also triggers on "LinkedIn profile", "DM", "direct message", "LinkedIn content", "post", "connection request", "lead magnet", "LinkedIn strategy", "authority", "LinkedIn growth", "LinkedIn followers". Do NOT use for LinkedIn Ads (use linkedin-ads-campaign-playbook or linkedin-claude-code-workflow), email copy (use cold-email-copy-playbook), or Clay enrichment (use clay-claude-code-skill-pack).
+
 
 ## Setup (Run Once Per Session)
 
